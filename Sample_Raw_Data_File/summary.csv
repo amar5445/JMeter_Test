@@ -1,0 +1,201 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,bytes,grpThreads,allThreads,Latency,IdleTime,Connect
+1754662425368,301,Checkout,200,OK,Thread Group 1-6,text,true,14341,10,10,210,0,81
+1754662425453,287,Search,200,OK,Thread Group 1-9,text,true,5413,10,10,192,0,86
+1754662425522,708,Login,200,OK,Thread Group 1-20,text,true,6249,10,10,612,0,74
+1754662425881,757,Checkout,200,OK,Thread Group 1-9,text,true,10495,10,10,690,0,76
+1754662425836,626,ProductDetails,200,OK,Thread Group 1-13,text,true,8885,10,10,584,0,80
+1754662425888,238,HomePage,200,OK,Thread Group 1-3,text,true,11967,10,10,142,0,93
+1754662425974,239,Checkout,200,OK,Thread Group 1-6,text,true,10056,10,10,191,0,83
+1754662426040,335,Login,200,OK,Thread Group 1-19,text,true,19334,10,10,287,0,55
+1754662426472,1192,Search,200,OK,Thread Group 1-14,text,true,9477,10,10,1136,0,72
+1754662427060,1182,Checkout,200,OK,Thread Group 1-6,text,true,19384,10,10,1129,0,94
+1754662425998,443,Login,200,OK,Thread Group 1-18,text,true,6551,10,10,399,0,63
+1754662427062,240,Checkout,200,OK,Thread Group 1-14,text,true,11699,10,10,212,0,59
+1754662426592,607,ProductDetails,200,OK,Thread Group 1-1,text,true,18559,10,10,564,0,67
+1754662427643,1043,Search,200,OK,Thread Group 1-13,text,true,13073,10,10,946,0,42
+1754662427356,1156,HomePage,200,OK,Thread Group 1-1,text,true,16592,10,10,1115,0,46
+1754662426283,368,ProductDetails,200,OK,Thread Group 1-11,text,true,19229,10,10,317,0,53
+1754662426888,170,ProductDetails,200,OK,Thread Group 1-2,text,true,14216,10,10,130,0,94
+1754662428343,1056,HomePage,200,OK,Thread Group 1-19,text,true,19043,10,10,961,0,73
+1754662426700,1101,Checkout,200,OK,Thread Group 1-17,text,true,17659,10,10,1003,0,84
+1754662428104,1298,Checkout,404,Not Found,Thread Group 1-9,text,false,13373,10,10,1213,0,70
+1754662427848,1404,Checkout,200,OK,Thread Group 1-16,text,true,10795,10,10,1382,0,57
+1754662427552,595,Search,200,OK,Thread Group 1-7,text,true,6008,10,10,517,0,55
+1754662427062,1478,Search,200,OK,Thread Group 1-18,text,true,12698,10,10,1415,0,93
+1754662428289,1138,HomePage,200,OK,Thread Group 1-12,text,true,18267,10,10,1063,0,87
+1754662429448,487,HomePage,200,OK,Thread Group 1-2,text,true,12893,10,10,417,0,48
+1754662429868,1207,ProductDetails,404,Not Found,Thread Group 1-8,text,false,14710,10,10,1115,0,65
+1754662430412,884,Login,200,OK,Thread Group 1-20,text,true,11037,10,10,825,0,81
+1754662429796,866,Search,200,OK,Thread Group 1-4,text,true,6837,10,10,769,0,76
+1754662428952,1403,Checkout,200,OK,Thread Group 1-15,text,true,17997,10,10,1339,0,66
+1754662431023,460,Checkout,200,OK,Thread Group 1-17,text,true,16609,10,10,395,0,73
+1754662428548,967,Login,200,OK,Thread Group 1-17,text,true,17198,10,10,946,0,41
+1754662427073,576,ProductDetails,500,Internal Server Error,Thread Group 1-17,text,false,7855,10,10,487,0,100
+1754662430456,986,Search,200,OK,Thread Group 1-2,text,true,11643,10,10,943,0,86
+1754662427678,1483,Checkout,200,OK,Thread Group 1-2,text,true,14876,10,10,1462,0,62
+1754662431692,1005,ProductDetails,500,Internal Server Error,Thread Group 1-10,text,false,6288,10,10,916,0,55
+1754662430793,353,Checkout,500,Internal Server Error,Thread Group 1-19,text,false,10269,10,10,305,0,97
+1754662430588,880,Search,200,OK,Thread Group 1-9,text,true,9363,10,10,852,0,50
+1754662431177,641,Search,500,Internal Server Error,Thread Group 1-1,text,false,8787,10,10,588,0,99
+1754662431638,167,Search,200,OK,Thread Group 1-16,text,true,9582,10,10,77,0,98
+1754662427708,1255,Checkout,200,OK,Thread Group 1-11,text,true,10207,10,10,1157,0,50
+1754662427408,690,Search,200,OK,Thread Group 1-1,text,true,6339,10,10,591,0,99
+1754662427623,1459,Checkout,200,OK,Thread Group 1-13,text,true,9272,10,10,1379,0,99
+1754662430576,657,Checkout,200,OK,Thread Group 1-9,text,true,18600,10,10,615,0,48
+1754662429066,1029,Checkout,200,OK,Thread Group 1-3,text,true,15592,10,10,937,0,85
+1754662431088,932,ProductDetails,500,Internal Server Error,Thread Group 1-5,text,false,15222,10,10,905,0,88
+1754662429103,312,Login,200,OK,Thread Group 1-3,text,true,15816,10,10,219,0,78
+1754662429278,296,ProductDetails,200,OK,Thread Group 1-2,text,true,14577,10,10,272,0,53
+1754662434392,531,ProductDetails,200,OK,Thread Group 1-17,text,true,15748,10,10,455,0,59
+1754662434008,551,HomePage,500,Internal Server Error,Thread Group 1-13,text,false,10809,10,10,480,0,82
+1754662431101,1122,ProductDetails,404,Not Found,Thread Group 1-10,text,false,14667,10,10,1102,0,76
+1754662430268,229,Login,200,OK,Thread Group 1-11,text,true,12412,10,10,192,0,55
+1754662427969,188,HomePage,200,OK,Thread Group 1-12,text,true,13050,10,10,92,0,54
+1754662433220,1189,Search,200,OK,Thread Group 1-7,text,true,19310,10,10,1091,0,99
+1754662434219,1448,Login,200,OK,Thread Group 1-20,text,true,18469,10,10,1387,0,69
+1754662432604,1095,Search,200,OK,Thread Group 1-12,text,true,18579,10,10,996,0,71
+1754662434223,1100,Login,200,OK,Thread Group 1-1,text,true,13198,10,10,1070,0,54
+1754662435000,1453,Checkout,200,OK,Thread Group 1-9,text,true,8511,10,10,1398,0,77
+1754662430840,199,ProductDetails,200,OK,Thread Group 1-19,text,true,5272,10,10,125,0,72
+1754662430530,768,ProductDetails,200,OK,Thread Group 1-5,text,true,17751,10,10,683,0,100
+1754662431327,1330,Search,200,OK,Thread Group 1-9,text,true,18940,10,10,1266,0,44
+1754662428908,613,HomePage,404,Not Found,Thread Group 1-9,text,false,18241,10,10,533,0,80
+1754662436165,1362,Search,200,OK,Thread Group 1-9,text,true,12667,10,10,1284,0,48
+1754662435226,1253,Checkout,200,OK,Thread Group 1-4,text,true,12654,10,10,1226,0,50
+1754662429211,1360,Login,200,OK,Thread Group 1-4,text,true,10775,10,10,1273,0,77
+1754662437720,846,HomePage,200,OK,Thread Group 1-10,text,true,6177,10,10,785,0,62
+1754662435053,595,Search,200,OK,Thread Group 1-15,text,true,16191,10,10,552,0,60
+1754662434344,1303,Search,200,OK,Thread Group 1-16,text,true,7459,10,10,1253,0,59
+1754662432738,1220,Search,500,Internal Server Error,Thread Group 1-4,text,false,16784,10,10,1152,0,96
+1754662434004,1460,ProductDetails,200,OK,Thread Group 1-8,text,true,11860,10,10,1429,0,64
+1754662437857,985,ProductDetails,200,OK,Thread Group 1-1,text,true,12038,10,10,939,0,64
+1754662429148,654,Checkout,200,OK,Thread Group 1-20,text,true,17511,10,10,590,0,84
+1754662436728,1159,Checkout,200,OK,Thread Group 1-19,text,true,9893,10,10,1094,0,96
+1754662432136,1193,ProductDetails,200,OK,Thread Group 1-4,text,true,18062,10,10,1168,0,59
+1754662429456,988,Checkout,200,OK,Thread Group 1-12,text,true,12221,10,10,945,0,83
+1754662439428,676,ProductDetails,200,OK,Thread Group 1-7,text,true,11273,10,10,648,0,40
+1754662431518,471,Checkout,200,OK,Thread Group 1-15,text,true,14726,10,10,384,0,57
+1754662439960,1331,Search,200,OK,Thread Group 1-17,text,true,17101,10,10,1253,0,91
+1754662435455,1100,ProductDetails,200,OK,Thread Group 1-19,text,true,18354,10,10,1044,0,62
+1754662429736,692,Checkout,200,OK,Thread Group 1-17,text,true,13023,10,10,629,0,84
+1754662437455,951,Login,200,OK,Thread Group 1-17,text,true,5085,10,10,884,0,79
+1754662440888,457,Login,200,OK,Thread Group 1-11,text,true,12436,10,10,436,0,64
+1754662430066,1076,HomePage,200,OK,Thread Group 1-10,text,true,19150,10,10,1002,0,93
+1754662432010,1134,ProductDetails,200,OK,Thread Group 1-15,text,true,12629,10,10,1061,0,80
+1754662431012,631,Search,200,OK,Thread Group 1-12,text,true,16250,10,10,597,0,90
+1754662438052,1235,Checkout,200,OK,Thread Group 1-4,text,true,18325,10,10,1206,0,58
+1754662434463,1081,Search,200,OK,Thread Group 1-6,text,true,18690,10,10,1006,0,82
+1754662433280,236,ProductDetails,200,OK,Thread Group 1-17,text,true,7269,10,10,165,0,42
+1754662436156,1395,Search,200,OK,Thread Group 1-7,text,true,17227,10,10,1303,0,98
+1754662432232,398,Search,200,OK,Thread Group 1-17,text,true,15013,10,10,334,0,70
+1754662438184,1049,ProductDetails,200,OK,Thread Group 1-2,text,true,5701,10,10,992,0,77
+1754662436708,202,HomePage,200,OK,Thread Group 1-4,text,true,5765,10,10,143,0,81
+1754662436561,809,Login,200,OK,Thread Group 1-8,text,true,5062,10,10,745,0,78
+1754662440548,963,Search,200,OK,Thread Group 1-13,text,true,7801,10,10,894,0,59
+1754662430111,1178,ProductDetails,200,OK,Thread Group 1-5,text,true,9398,10,10,1095,0,59
+1754662430256,887,Login,200,OK,Thread Group 1-17,text,true,6909,10,10,797,0,81
+1754662436388,335,Search,200,OK,Thread Group 1-3,text,true,16740,10,10,272,0,67
+1754662436600,505,ProductDetails,200,OK,Thread Group 1-4,text,true,5945,10,10,445,0,70
+1754662442925,281,Login,404,Not Found,Thread Group 1-16,text,false,6287,10,10,230,0,45
+1754662436834,1382,Search,200,OK,Thread Group 1-17,text,true,8415,10,10,1315,0,100
+1754662431209,1462,ProductDetails,200,OK,Thread Group 1-11,text,true,13780,10,10,1389,0,95
+1754662444368,708,ProductDetails,200,OK,Thread Group 1-17,text,true,5526,10,10,624,0,40
+1754662433044,717,Login,200,OK,Thread Group 1-7,text,true,9023,10,10,697,0,99
+1754662435262,568,ProductDetails,200,OK,Thread Group 1-20,text,true,17627,10,10,510,0,43
+1754662431857,1076,Search,500,Internal Server Error,Thread Group 1-20,text,false,8118,10,10,993,0,79
+1754662436912,427,Search,200,OK,Thread Group 1-17,text,true,16105,10,10,364,0,67
+1754662433558,804,Checkout,200,OK,Thread Group 1-2,text,true,15861,10,10,776,0,56
+1754662437134,975,Login,200,OK,Thread Group 1-18,text,true,14343,10,10,903,0,69
+1754662443558,577,Login,200,OK,Thread Group 1-1,text,true,9997,10,10,539,0,64
+1754662437032,391,Checkout,200,OK,Thread Group 1-5,text,true,16076,10,10,330,0,56
+1754662446296,679,Search,200,OK,Thread Group 1-14,text,true,13418,10,10,598,0,79
+1754662434058,236,Login,500,Internal Server Error,Thread Group 1-1,text,false,8562,10,10,177,0,77
+1754662444127,769,Login,200,OK,Thread Group 1-9,text,true,12351,10,10,687,0,79
+1754662437576,251,ProductDetails,200,OK,Thread Group 1-12,text,true,11340,10,10,184,0,91
+1754662443109,1224,ProductDetails,200,OK,Thread Group 1-1,text,true,9312,10,10,1129,0,54
+1754662434260,1287,Login,200,OK,Thread Group 1-6,text,true,19457,10,10,1210,0,79
+1754662435488,155,Search,200,OK,Thread Group 1-7,text,true,18648,10,10,134,0,89
+1754662438708,1213,Login,200,OK,Thread Group 1-15,text,true,7830,10,10,1165,0,100
+1754662435898,966,HomePage,200,OK,Thread Group 1-4,text,true,17004,10,10,942,0,76
+1754662441416,1272,ProductDetails,200,OK,Thread Group 1-15,text,true,7396,10,10,1226,0,78
+1754662440362,291,HomePage,200,OK,Thread Group 1-19,text,true,6818,10,10,236,0,78
+1754662440848,1136,ProductDetails,200,OK,Thread Group 1-8,text,true,12890,10,10,1090,0,70
+1754662444123,1278,ProductDetails,200,OK,Thread Group 1-3,text,true,15878,10,10,1189,0,74
+1754662437812,342,Search,200,OK,Thread Group 1-13,text,true,9083,10,10,261,0,77
+1754662431764,1366,Checkout,200,OK,Thread Group 1-16,text,true,7377,10,10,1315,0,98
+1754662445952,334,Search,200,OK,Thread Group 1-16,text,true,10907,10,10,238,0,54
+1754662447868,921,Search,200,OK,Thread Group 1-4,text,true,11450,10,10,892,0,70
+1754662433684,210,Search,200,OK,Thread Group 1-10,text,true,17476,10,10,123,0,56
+1754662448228,539,HomePage,200,OK,Thread Group 1-13,text,true,6600,10,10,472,0,73
+1754662447512,1359,Login,500,Internal Server Error,Thread Group 1-19,text,false,15844,10,10,1321,0,91
+1754662442138,1462,ProductDetails,200,OK,Thread Group 1-9,text,true,18628,10,10,1389,0,98
+1754662437718,915,Login,200,OK,Thread Group 1-12,text,true,8800,10,10,835,0,95
+1754662434014,1324,Search,200,OK,Thread Group 1-7,text,true,6790,10,10,1285,0,89
+1754662448996,542,HomePage,500,Internal Server Error,Thread Group 1-18,text,false,9393,10,10,489,0,69
+1754662451436,1461,HomePage,200,OK,Thread Group 1-4,text,true,18630,10,10,1420,0,81
+1754662441180,1261,ProductDetails,200,OK,Thread Group 1-2,text,true,17333,10,10,1169,0,88
+1754662446023,434,HomePage,500,Internal Server Error,Thread Group 1-4,text,false,8987,10,10,413,0,63
+1754662442096,913,Search,200,OK,Thread Group 1-11,text,true,18821,10,10,888,0,99
+1754662450028,976,Login,200,OK,Thread Group 1-16,text,true,9410,10,10,922,0,97
+1754662443446,767,Checkout,200,OK,Thread Group 1-13,text,true,17662,10,10,699,0,76
+1754662437739,1372,Search,200,OK,Thread Group 1-8,text,true,15345,10,10,1329,0,54
+1754662432648,1498,HomePage,200,OK,Thread Group 1-15,text,true,19794,10,10,1401,0,80
+1754662438199,796,Checkout,200,OK,Thread Group 1-9,text,true,15009,10,10,709,0,98
+1754662449650,1400,Checkout,200,OK,Thread Group 1-13,text,true,16621,10,10,1350,0,62
+1754662452252,829,Search,200,OK,Thread Group 1-2,text,true,18578,10,10,787,0,91
+1754662437464,607,Checkout,200,OK,Thread Group 1-9,text,true,8438,10,10,517,0,51
+1754662441173,756,Login,200,OK,Thread Group 1-17,text,true,8681,10,10,723,0,79
+1754662448436,752,Login,200,OK,Thread Group 1-19,text,true,7304,10,10,714,0,90
+1754662453004,1260,HomePage,200,OK,Thread Group 1-6,text,true,5560,10,10,1206,0,64
+1754662439576,1258,Checkout,200,OK,Thread Group 1-17,text,true,12085,10,10,1205,0,57
+1754662439374,785,ProductDetails,404,Not Found,Thread Group 1-16,text,false,5257,10,10,696,0,51
+1754662443518,185,HomePage,200,OK,Thread Group 1-13,text,true,15920,10,10,134,0,79
+1754662436693,907,ProductDetails,200,OK,Thread Group 1-11,text,true,19570,10,10,833,0,92
+1754662435856,638,Checkout,200,OK,Thread Group 1-2,text,true,9400,10,10,577,0,87
+1754662449389,609,Checkout,200,OK,Thread Group 1-10,text,true,17115,10,10,552,0,74
+1754662445080,446,Login,200,OK,Thread Group 1-5,text,true,7541,10,10,355,0,50
+1754662436838,338,Search,200,OK,Thread Group 1-16,text,true,14153,10,10,307,0,57
+1754662445180,680,HomePage,200,OK,Thread Group 1-17,text,true,5422,10,10,626,0,96
+1754662444208,1498,Checkout,200,OK,Thread Group 1-19,text,true,6578,10,10,1447,0,84
+1754662442116,380,Search,200,OK,Thread Group 1-1,text,true,10226,10,10,337,0,92
+1754662437452,1196,Checkout,200,OK,Thread Group 1-5,text,true,14639,10,10,1129,0,81
+1754662450968,660,Search,200,OK,Thread Group 1-20,text,true,19624,10,10,597,0,76
+1754662452899,1449,ProductDetails,200,OK,Thread Group 1-14,text,true,16383,10,10,1371,0,89
+1754662434116,825,Checkout,404,Not Found,Thread Group 1-5,text,false,13044,10,10,770,0,90
+1754662434007,248,ProductDetails,200,OK,Thread Group 1-12,text,true,8260,10,10,157,0,51
+1754662449804,1480,Search,200,OK,Thread Group 1-2,text,true,5810,10,10,1410,0,40
+1754662435598,1391,Login,200,OK,Thread Group 1-2,text,true,9670,10,10,1301,0,58
+1754662449106,1128,Checkout,200,OK,Thread Group 1-10,text,true,15716,10,10,1049,0,86
+1754662447078,536,Search,200,OK,Thread Group 1-13,text,true,18936,10,10,513,0,62
+1754662454600,391,Login,200,OK,Thread Group 1-20,text,true,9892,10,10,330,0,52
+1754662445141,456,Search,200,OK,Thread Group 1-11,text,true,12767,10,10,371,0,40
+1754662441858,231,Login,200,OK,Thread Group 1-14,text,true,7805,10,10,182,0,63
+1754662443152,285,HomePage,500,Internal Server Error,Thread Group 1-2,text,false,17645,10,10,261,0,58
+1754662449792,1320,Login,200,OK,Thread Group 1-3,text,true,12724,10,10,1262,0,58
+1754662444571,415,Login,200,OK,Thread Group 1-17,text,true,11614,10,10,388,0,55
+1754662452860,955,HomePage,200,OK,Thread Group 1-15,text,true,9807,10,10,905,0,57
+1754662448293,1492,Checkout,200,OK,Thread Group 1-11,text,true,11237,10,10,1414,0,67
+1754662446136,243,ProductDetails,200,OK,Thread Group 1-10,text,true,10497,10,10,178,0,81
+1754662453865,1053,Login,200,OK,Thread Group 1-3,text,true,13985,10,10,992,0,57
+1754662450822,1489,Login,200,OK,Thread Group 1-17,text,true,10179,10,10,1458,0,64
+1754662435750,814,Login,500,Internal Server Error,Thread Group 1-5,text,false,10716,10,10,715,0,80
+1754662455788,892,ProductDetails,200,OK,Thread Group 1-1,text,true,9783,10,10,853,0,75
+1754662440391,1309,Checkout,200,OK,Thread Group 1-4,text,true,10016,10,10,1289,0,48
+1754662456126,612,Checkout,200,OK,Thread Group 1-20,text,true,15514,10,10,537,0,97
+1754662450988,650,Checkout,200,OK,Thread Group 1-1,text,true,8751,10,10,623,0,60
+1754662444872,1298,ProductDetails,200,OK,Thread Group 1-6,text,true,6162,10,10,1216,0,49
+1754662434803,868,HomePage,200,OK,Thread Group 1-7,text,true,14623,10,10,822,0,78
+1754662461452,405,Checkout,200,OK,Thread Group 1-13,text,true,5381,10,10,381,0,56
+1754662442011,484,Checkout,200,OK,Thread Group 1-17,text,true,8955,10,10,390,0,48
+1754662458268,1434,Search,200,OK,Thread Group 1-12,text,true,12341,10,10,1401,0,89
+1754662445024,1388,Login,200,OK,Thread Group 1-14,text,true,6737,10,10,1357,0,62
+1754662447218,1416,Search,200,OK,Thread Group 1-20,text,true,13834,10,10,1393,0,79
+1754662443131,264,HomePage,200,OK,Thread Group 1-6,text,true,7673,10,10,214,0,78
+1754662448408,965,Login,500,Internal Server Error,Thread Group 1-1,text,false,11953,10,10,881,0,62
+1754662441773,693,HomePage,200,OK,Thread Group 1-12,text,true,17697,10,10,618,0,80
+1754662462034,1242,Checkout,404,Not Found,Thread Group 1-11,text,false,12193,10,10,1219,0,64
+1754662456958,513,Search,200,OK,Thread Group 1-12,text,true,5316,10,10,430,0,69
+1754662461040,831,Checkout,200,OK,Thread Group 1-10,text,true,7259,10,10,802,0,70
+1754662457873,718,HomePage,404,Not Found,Thread Group 1-9,text,false,18284,10,10,620,0,99
+1754662458038,803,ProductDetails,500,Internal Server Error,Thread Group 1-12,text,false,12136,10,10,771,0,99
+1754662446860,1266,Login,200,OK,Thread Group 1-16,text,true,9315,10,10,1179,0,59
